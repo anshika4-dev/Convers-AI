@@ -119,11 +119,3 @@ This project is licensed under the MIT License – see the LICENSE.md file for d
 
 ---
 
-## 📧 Contact
-
-Ansh  
-Email: anshs.dev@gmail.com  
-LinkedIn: https://www.linkedin.com/in/anshs-dev  
-GitHub: https://github.com/anshs-dev  
-
-Project Link: https://github.com/anshs-dev/enchanted-chatbot
