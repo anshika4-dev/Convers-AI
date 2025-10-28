@@ -1,11 +1,7 @@
-# 👑 Enchanted AI – The Multi-Tool Productivity Agent
+# 👑 ConversAI – The Multi-Tool Productivity Agent
 
-Enchanted is a modern, intelligent, and multi-tool AI assistant designed to be a versatile productivity partner.  
+ConversAI is a modern, intelligent, and multi-tool AI assistant designed to be a versatile productivity partner.  
 Built with Python, Flask, and the Google Gemini API, this agent goes beyond simple Q&A by dynamically selecting the best tool for a user's request, from live web searches to in-depth document analysis.
-
-➡️ View the Live Demo Here
-https://enchanted-chatbot.onrender.com
----
 
 ## ✨ Core Features & Capabilities
 
@@ -52,7 +48,7 @@ Follow these instructions to set up a local development environment.
 ### ⚙️ Installation & Setup
 
 1. Clone the Repository
-   git clone https://github.com/anshs-dev/enchanted-chatbot.git
+   git clone https://github.com/anshika4-dev/Convers-AI.git
    cd enchanted-chatbot
 
 2. Create & Activate Virtual Environment
